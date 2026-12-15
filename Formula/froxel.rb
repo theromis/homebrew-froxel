@@ -3,7 +3,7 @@
 class Froxel < Formula
   desc "Voxel editor with a path tracer and an MCP server"
   homepage "https://github.com/theromis/Froxel"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   livecheck do
@@ -16,17 +16,17 @@ class Froxel < Formula
   on_linux do
     on_intel do
       url "https://github.com/theromis/Froxel/releases/download/v#{version}/froxel-#{version}-linux-x86_64.tar.gz"
-      sha256 "0669cb3ba5523d145ff3fd5d70f6b4f01143724bff568ee0aa1f86503fb6c8d7"
+      sha256 "e6ef186344ad5de5e217f63fd901c9de38a9aab16b87e9cb7150afd40a53416f"
     end
     on_arm do
       url "https://github.com/theromis/Froxel/releases/download/v#{version}/froxel-#{version}-linux-aarch64.tar.gz"
-      sha256 "ff9dbccb470b348914d9447a48c38d6614b86758cedfc75b1f6a710ef045309d"
+      sha256 "58e11ebc29afd708f7ca372283fc4b29329f47e9f36b3b4fa6c3ffcfae110678"
     end
   end
 
   def install
     bin.install "froxel"
-    # Open Image Denoise (the x86_64 tarball): froxel loads it from
+    # Open Image Denoise (the x86_64 and aarch64 tarballs): froxel loads it from
     # ../lib/froxel/lib, a folder named lib as its RPATH ($ORIGIN/../lib) asks.
     (lib/"froxel/lib").install Dir["lib/*.so*"] if File.directory?("lib")
     (share/"doc/froxel").install Dir["lib/OIDN-*.txt"]
