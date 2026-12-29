@@ -3,7 +3,7 @@
 class Froxel < Formula
   desc "Voxel editor with a path tracer and an MCP server"
   homepage "https://github.com/lonje/froxel"
-  version "0.10.3"
+  version "0.10.4"
   license "MIT"
 
   livecheck do
@@ -16,11 +16,11 @@ class Froxel < Formula
   on_linux do
     on_intel do
       url "https://github.com/lonje/froxel/releases/download/v#{version}/froxel-#{version}-linux-x86_64.tar.gz"
-      sha256 "1e53515cc97f1f9bfac25ee98d1606da3dda070286593fc6be8d4f8a871fffb7"
+      sha256 "57406933a189a0590b364a882798aebdfbbf44ce052e0cb4d714a19a4372490f"
     end
     on_arm do
       url "https://github.com/lonje/froxel/releases/download/v#{version}/froxel-#{version}-linux-aarch64.tar.gz"
-      sha256 "22ec0f257f2f09e2997e836ab2a016374ce099402432e3f449dc2b308962764c"
+      sha256 "0f404c1c7b2432eb39c5648446edd661dbc51f549eadb8c298f84277086ff258"
     end
   end
 
